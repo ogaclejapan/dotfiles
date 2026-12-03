@@ -1,11 +1,11 @@
 #:schema https://developers.openai.com/codex/config-schema.json
 
-model = "gpt-6.1-sol"
-model_reasoning_effort = "high"
+model = "gpt-6.2-sol"
+model_reasoning_effort = "xhigh"
 
 [agents]
-default_subagent_model = "gpt-6-luna"
-default_subagent_reasoning_effort = "max"
+default_subagent_model = "gpt-6.2-sol"
+default_subagent_reasoning_effort = "medium"
 
 [tui.model_availability_nux]
 "gpt-5.5" = 4
